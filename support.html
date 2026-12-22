@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCP Now support</title>
+<meta name="description" content="Help with connecting, copying files and removing your data.">
+<link rel="icon" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="win">
+<header class="bar"><span class="lights" aria-hidden="true"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></span><nav aria-label="Pages" style="display:flex;gap:4px"><a href="./"><svg aria-hidden="true" width=16 height=16 viewBox="0 0 24 24" fill=none stroke="currentColor" stroke-width=1.7 stroke-linecap=round stroke-linejoin=round><path d="M3 11l9-7 9 7M5.5 9.5V20h4.5v-6h4v6h4.5V9.5"/></svg>Home</a><a href="privacy.html"><svg aria-hidden="true" width=16 height=16 viewBox="0 0 24 24" fill=none stroke="currentColor" stroke-width=1.7 stroke-linecap=round stroke-linejoin=round><path d="M12 3l7.5 3v5.5c0 4.5-3 8-7.5 9.5-4.5-1.5-7.5-5-7.5-9.5V6zM8.8 12l2.3 2.3 4.2-4.6"/></svg>Privacy</a><a href="support.html" aria-current="page"><svg aria-hidden="true" width=16 height=16 viewBox="0 0 24 24" fill=none stroke="currentColor" stroke-width=1.7 stroke-linecap=round stroke-linejoin=round><path d="M12 11v6M12 7.6v.1"/><circle cx="12" cy=" 12" r=" 9"/></svg>Support</a></nav></header>
+<main>
+<article class="doc">
+<h1>Support</h1>
+<p class="lead">Can’t find your answer here? Email us and say what you were trying to do and what happened.</p>
+<p style="margin:20px 0 0"><a class="btn" href="mailto:support@sharkster.net?subject=SCP%20Now%20support">Email support</a></p>
+<p class="small" style="margin-top:12px">support@sharkster.net. Never send us a password or a private key.</p>
+<h2>Connect for the first time</h2>
+<div class="group"><div style="padding:16px 20px 8px"><ol><li>In <b>Quick connect</b>, type <code>user@server.com</code> and click <b>Connect</b>.</li><li>Check that it is the right server, then choose <b>Trust and connect</b>.</li><li>Enter your password. Your files are on the left and the server’s are on the right.</li><li>Drag files across to copy them.</li></ol></div></div>
+<h2>Connecting</h2>
+<div class="group"><details><summary>It says it couldn’t connect</summary><div><p>Check the host name, port and user name. Your server must allow SSH, usually on port 22. For details, open the “•••” menu in the toolbar and choose <b>Connection Log</b>.</p></div></details><details><summary>How do I use a private key?</summary><div><p>Edit the site, set Authentication to <b>Private key</b>, then click <b>Choose…</b> and pick the key file. If it has a passphrase, SCP Now asks for it.</p></div></details><details><summary>It says the server’s identity has changed</summary><div><p>This happens when a server is reinstalled, but it can also mean someone is intercepting the connection. Check with whoever runs the server. If the change is expected, choose <b>Forget old key…</b> and connect again.</p></div></details><details><summary>Does it work with FTP, WebDAV or S3?</summary><div><p>No. SCP Now works with SFTP, and with older servers that only offer SCP.</p></div></details></div>
+<h2>Files</h2>
+<div class="group"><details><summary>I can’t see some folders on my Mac</summary><div><p>App Store apps can only open folders you allow. Click the arrow at the end of the folder path, choose <b>Choose Folder…</b> and pick the one you want. SCP Now remembers it.</p></div></details><details><summary>How do I show hidden files?</summary><div><p>Press <b>⇧⌘.</b> or click the eye above the file list.</p></div></details><details><summary>A transfer stopped halfway</summary><div><p>Open <b>Transfers</b> at the bottom of the window and try it again. With SFTP, SCP Now can continue from where it stopped.</p></div></details></div>
+<h2>Your data and purchase</h2>
+<div class="group"><details><summary>How do I move my sites to another Mac?</summary><div><p>Choose <b>File, Export Sites…</b> on the old Mac and <b>File, Import Sites…</b> on the new one. Passwords are not included, so you enter them again.</p></div></details><details id="remove"><summary>How do I remove everything?</summary><div><p>Delete your sites in SCP Now first, which also removes their saved passwords. Then quit the app, move it to the Trash, and delete the folder <code>~/Library/Containers/com.scpnow.app</code> if it is still there.</p></div></details><details><summary>How do I get a refund?</summary><div><p>Apple handles refunds. Go to <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> and sign in with the account you used.</p></div></details></div>
+</article>
+<script>var d=document.querySelector(location.hash||"_");if(d&&d.tagName==="DETAILS")d.open=true</script>
+</main>
+<footer><span>© 2026 SCP Now</span><a href="mailto:support@sharkster.net">support@sharkster.net</a></footer>
+</div>
+</body>
+</html>
