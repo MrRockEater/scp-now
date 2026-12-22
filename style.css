@@ -13,7 +13,7 @@ h1{margin:0;font-size:clamp(30px,5vw,42px);line-height:1.12;letter-spacing:-.022
 p{margin:0 0 14px}.lead{font-size:18px;color:var(--t2);margin:12px 0 0;text-wrap:pretty}.small{font-size:14px;color:var(--t2)}
 .hero{text-align:center}.hero img.app{width:104px;height:104px;display:block;margin:0 auto 18px}.hero .lead{max-width:34em;margin-inline:auto}
 .shot{margin:40px 0 0}.shot img{display:block;width:100%;height:auto;border-radius:11px;box-shadow:0 0 0 .5px var(--b),0 18px 44px rgba(10,25,60,.2)}
-.btn{display:inline-flex;align-items:center;min-height:40px;padding:0 20px;border-radius:9px;background:var(--btn);color:#fff;font-weight:500;text-decoration:none}.btn:hover{filter:brightness(1.08)}
+.btn{border:0;font:inherit;cursor:pointer;display:inline-flex;align-items:center;min-height:40px;padding:0 20px;border-radius:9px;background:var(--btn);color:#fff;font-weight:500;text-decoration:none}.btn:hover{filter:brightness(1.08)}
 .group{margin:16px 0;border:1px solid var(--bs);border-radius:12px;background:var(--panel);overflow:hidden}
 .row{display:flex;gap:14px;padding:15px 18px}.row+.row{border-top:1px solid var(--bs)}.row b{display:block;font-weight:600}.row span.d{display:block;color:var(--t2);font-size:15px;line-height:1.5}
 .it{display:grid;place-items:center;flex:none;margin-top:2px}.it svg,.bar svg{display:block}

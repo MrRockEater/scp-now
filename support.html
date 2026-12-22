@@ -16,8 +16,9 @@
 <article class="doc">
 <h1>Support</h1>
 <p class="lead">Can’t find your answer here? Email us and say what you were trying to do and what happened.</p>
-<p style="margin:20px 0 0"><a class="btn" href="mailto:support@sharkster.net?subject=SCP%20Now%20support">Email support</a></p>
-<p class="small" style="margin-top:12px">support@sharkster.net. Never send us a password or a private key.</p>
+<p style="margin:20px 0 0"><button class="btn" id="mail" type="button" data-m="dGVuLnJldHNrcmFoc0B0cm9wcHVz">Show email address</button></p>
+<noscript><p class="small">Turn on JavaScript to see the email address.</p></noscript>
+<p class="small" style="margin-top:12px">Never send us a password or a private key.</p>
 <h2>Connect for the first time</h2>
 <div class="group"><div style="padding:16px 20px 8px"><ol><li>In <b>Quick connect</b>, type <code>user@server.com</code> and click <b>Connect</b>.</li><li>Check that it is the right server, then choose <b>Trust and connect</b>.</li><li>Enter your password. Your files are on the left and the server’s are on the right.</li><li>Drag files across to copy them.</li></ol></div></div>
 <h2>Connecting</h2>
@@ -27,9 +28,9 @@
 <h2>Your data and purchase</h2>
 <div class="group"><details><summary>How do I move my sites to another Mac?</summary><div><p>Choose <b>File, Export Sites…</b> on the old Mac and <b>File, Import Sites…</b> on the new one. Passwords are not included, so you enter them again.</p></div></details><details id="remove"><summary>How do I remove everything?</summary><div><p>Delete your sites in SCP Now first, which also removes their saved passwords. Then quit the app, move it to the Trash, and delete the folder <code>~/Library/Containers/com.scpnow.app</code> if it is still there.</p></div></details><details><summary>How do I get a refund?</summary><div><p>Apple handles refunds. Go to <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> and sign in with the account you used.</p></div></details></div>
 </article>
-<script>var d=document.querySelector(location.hash||"_");if(d&&d.tagName==="DETAILS")d.open=true</script>
+<script>var d=document.querySelector(location.hash||"_");if(d&&d.tagName==="DETAILS")d.open=true;document.getElementById("mail").onclick=function(){var m=atob(this.dataset.m).split("").reverse().join(""),a=document.createElement("a");a.className="btn";a.textContent=m;a.href="mail"+"to:"+m+"?subject=SCP%20Now%20support";this.replaceWith(a);a.focus()}</script>
 </main>
-<footer><span>© 2026 SCP Now</span><a href="mailto:support@sharkster.net">support@sharkster.net</a></footer>
+<footer><span>© 2026 SCP Now</span><a href="support.html">Support</a></footer>
 </div>
 </body>
 </html>
